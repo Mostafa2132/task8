@@ -1,6 +1,6 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Layout from "./Components/Layout/Layout";
-import Dashboard from "./Pages/Dashboard/Dashboard.JSX";
+import Dashboard from "./Pages/Dashboard/Dashboard";
 import AddJob from "./Pages/AddJob/AddJob";
 import JobDetails from "./Pages/JobDetails/JobDetails";
 import JobProvider from "./context/JobContext";
@@ -26,7 +26,7 @@ const routes = createBrowserRouter([
       },
     ],
   },
-  { path: "*", element: <NotFound/>},
+  { path: "*", element: <NotFound /> },
 ]);
 
 function App() {
